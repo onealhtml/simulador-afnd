@@ -25,3 +25,7 @@ Testing/
 .DS_Store
 Thumbs.db
 
+
+# Arquivos de lock do LibreOffice/Word
+.~lock.*#
+~$*
