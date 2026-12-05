@@ -27,12 +27,8 @@ sentença foi **ACEITA** ou **REJEITADA**.
 
 ## Como executar
 
-**Online, sem instalar nada:** https://163-176-202-35.sslip.io (no ar até
-09/12/2026; depois disso, use uma das opções abaixo).
-
-**Executável para Windows:** o `SimuladorAFND.exe` (núcleo em C, servidor e páginas num
-arquivo só) não vai no zip por causa do limite de tamanho do envio. Ele é gerado pelo
-workflow do GitHub Actions do repositório do projeto.
+**Executável para Windows:** o workflow `.github/workflows/exe-windows.yml` gera o
+`SimuladorAFND.exe` (núcleo em C, servidor e páginas num arquivo só) pela aba Actions.
 
 **Jeito mais rápido com o código-fonte (um comando):** com Python 3 e um compilador C instalados,
 
@@ -119,8 +115,8 @@ q0 a -> q1
 q1 & -> q2
 ```
 
-Detalhes do formato, da linha de comando do C e do JSON trocado com o servidor em
-[`docs/formato.md`](docs/formato.md).
+A linha de comando do C (abaixo) imprime a resposta em JSON: o autômato, os passos,
+a árvore de caminhos e o resultado ACEITA/REJEITADA.
 
 ## Linha de comando (sem interface)
 
@@ -150,10 +146,9 @@ src/            núcleo em C
 servidor/       servidor Flask (app.py) e páginas (static/)
 exemplos/       autômatos de exemplo
 testes/         testes automáticos
-docs/           formato do arquivo e do JSON
-relatorio/      relatório (PDF)
 ```
 
 Bibliotecas de terceiros (licença MIT), incluídas em `servidor/static/vendor/`:
 [Cytoscape.js](https://js.cytoscape.org) 3.30.2, [dagre](https://github.com/dagrejs/dagre) 0.8.5
-e [cytoscape-dagre](https://github.com/cytoscape/cytoscape.js-dagre) 2.5.0.
+e [cytoscape-dagre](https://github.com/cytoscape/cytoscape.js-dagre) 2.5.0; fontes STIX Two Text e
+Red Hat Text (licença OFL, com os arquivos de licença em `servidor/static/vendor/fonts/`).

@@ -31,7 +31,7 @@ function definirDestinos(estado, simbolo, lista) {
     modelo.delta[estado][simbolo] = lista;
 }
 
-// Gera o texto no formato do arquivo .afn (documentado em docs/formato.md).
+// Gera o texto no formato do arquivo .afn (o mesmo que o núcleo em C lê).
 function gerarTextoAfn() {
     const linhas = [
         "alfabeto: " + modelo.alfabeto.join(" "),

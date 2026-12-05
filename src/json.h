@@ -1,6 +1,6 @@
 /*
  * json.h - saída em JSON para o servidor Python (issue #6).
- * O schema está documentado em docs/formato.md.
+ * O servidor (servidor/app.py) repassa esse JSON para as páginas.
  */
 #ifndef JSON_H
 #define JSON_H
